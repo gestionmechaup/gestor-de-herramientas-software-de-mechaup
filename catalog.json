@@ -1,0 +1,12 @@
+{
+  "apps": [
+    {
+      "id": "analizador-datos-climaticos",
+      "name": "Analizador de datos climáticos",
+      "description": "Software de cálculo de incertidumbres de ciclo climático y verificaciones de ciclo",
+      "latest_version": "1.0.4",
+      "executable": "analizador_datos_climaticos.exe",
+      "asset_name": "analizador_datos_climaticos.zip"
+    }
+  ]
+}
